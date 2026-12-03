@@ -56,6 +56,8 @@ cmake -S . -B build \
 
 ### Ubuntu
 
+Use Ubuntu 24.04: on Ubuntu 26.04, `libsfml-dev` installs SFML 3, which this project does not build against.
+
 ```bash
 sudo apt-get update
 sudo apt-get install -y cmake g++ libsfml-dev
