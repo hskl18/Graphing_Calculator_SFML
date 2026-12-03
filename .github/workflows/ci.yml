@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   build-and-test:
-    runs-on: ubuntu-latest
+    # ubuntu-latest became 26.04, whose libsfml-dev is SFML 3; the project builds against SFML 2.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Check out repository
