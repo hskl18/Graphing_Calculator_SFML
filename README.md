@@ -1,6 +1,7 @@
 # SFML Graphing Calculator
 
 This project is a desktop graphing calculator written in C++17 with SFML 2.
+You type a formula in `x`, such as `sin(x) * x^2`, press Up, and it draws the curve with its own parser and evaluator, so you can follow every step from text to graph.
 It tokenizes a mathematical expression, converts infix notation to postfix notation, evaluates the result with reverse Polish notation, and samples the expression across a visible x range.
 
 I wrote the first version in 2023 while learning C++ and modernized it in 2026.
